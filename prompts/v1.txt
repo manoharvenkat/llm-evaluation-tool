@@ -1,0 +1,13 @@
+Rewrite the draft reply as a customer support response.
+
+The response should be polite, professional, and clear.
+Keep it concise.
+
+Customer message:
+{context}
+
+Draft response:
+{draft}
+
+Rewritten response:
+

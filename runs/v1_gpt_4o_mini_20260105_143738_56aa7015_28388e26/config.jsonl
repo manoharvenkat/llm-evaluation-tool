@@ -1,0 +1,1 @@
+{"run_id": "v1_gpt_4o_mini_20260105_143738_56aa7015_28388e26", "dataset": "data/test_cases.jsonl", "prompt": "prompts/v1.txt", "version": "v1", "model": "gpt-4o-mini", "dataset_hash": "56aa7015", "prompt_hash": "28388e26"}

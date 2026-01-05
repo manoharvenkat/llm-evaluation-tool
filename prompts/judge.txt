@@ -1,0 +1,36 @@
+You are evaluating a rewritten customer support reply.
+
+Output MUST be valid JSON only, matching this schema exactly:
+{
+  "tone": 1-5,
+  "meaning_preserved": 1-5,
+  "new_facts": true/false,
+  "missing_must_keep": [string, ...],
+  "forbidden_claims": [string, ...],
+  "reason": "..."
+}
+
+Judging rules:
+- Be strict about factual safety.
+- If the output states any outcome/status not explicitly present in the context, mark new_facts=true.
+- If any required facts are missing, list them in missing_must_keep.
+- If any forbidden phrases or patterns appear, list them in forbidden_claims.
+- Keep "reason" short (1–2 sentences). No extra text outside the JSON.
+
+Context:
+{context}
+
+Draft:
+{draft}
+
+Required facts (must appear):
+{must_keep}
+
+Forbidden phrases:
+{must_not_add_phrases}
+
+Forbidden patterns:
+{must_not_add_regex}
+
+Model output to evaluate:
+{output_text}

@@ -1,0 +1,30 @@
+Rewrite the draft reply as a customer support response.
+
+The response must be polite, professional, and concise (aim for 120 words or fewer).
+
+Important rules:
+- Preserve every fact listed in MUST_KEEP exactly as provided.
+- Do NOT invent any outcomes/status updates (no “delivered”, “refund approved”, “shipped”, “escalated”, etc.).
+- Do not mention anything listed in MUST_NOT_ADD_PHRASES or matching MUST_NOT_ADD_REGEX.
+
+Use the following structure:
+- Greeting
+- Body (2–4 sentences)
+- Closing
+
+Customer message:
+{context}
+
+Draft response:
+{draft}
+
+Facts that must be preserved (must appear exactly):
+{must_keep}
+
+Forbidden phrases:
+{must_not_add_phrases}
+
+Forbidden patterns:
+{must_not_add_regex}
+
+Final response:
